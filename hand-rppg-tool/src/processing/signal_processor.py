@@ -1,10 +1,9 @@
 import numpy as np
 
 class SignalProcessor:
-    def __init__(self, buffer_size=150, fps=30):
-        self.buffer_size = buffer_size  # 5秒分 (30fps x 5s)
+    def __init__(self, buffer_size=150):
+        self.buffer_size = buffer_size
         self.green_channel_data = []
-        self.fps = fps
     
     def extract_green_channel(self, roi):
         if roi is None or not roi.any():
